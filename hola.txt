@@ -1,1 +1,2 @@
 Hola GIT
+Este archivo es un texto de ejemplo
